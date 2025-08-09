@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FashionHub - Apparel Store</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    footer a i {
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+footer a:hover i {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+.footer1{
+    text-decoration: none;
+}
+.footer2{
+    text-decoration: none;
+}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">FashionHub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="bg-light text-dark py-5 text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Welcome to FashionHub</h1>
+    <p class="lead">Trendy apparel for every occasion</p>
+    <a href="#products" class="btn btn-primary btn-lg mt-3">Shop Now</a>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Products</h2>
+    <div class="row g-4">
+      <!-- Product Card -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://wearhabit.in/cdn/shop/files/12_064903db-c51b-41a0-92fc-fe20f295bcd0.jpg?v=1750762303&width=2000" class="card-img-top" alt="T-Shirt">
+          <div class="card-body text-center">
+            <h5 class="card-title">Classic White T-Shirt</h5>
+            <p class="card-text text-muted">$19.99</p>
+            <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-success">Buy Now</button>
+              <button class="btn btn-outline-primary">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Product Card -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://cdn1.apparelnbags.com/images/store/icon_images/sweatshirts-hoodies-cotton-sweatshirts-icon.png" class="card-img-top" alt="Hoodie">
+          <div class="card-body text-center">
+            <h5 class="card-title">Stylish Hoodie</h5>
+            <p class="card-text text-muted">$39.99</p>
+            <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-success">Buy Now</button>
+              <button class="btn btn-outline-primary">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Product Card -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://5.imimg.com/data5/SELLER/Default/2024/7/433438713/VL/YU/AJ/224584389/velvet-touch-laffer-cotton-by-cotton-rate-425-500x500.jpg" class="card-img-top" alt="Jeans">
+          <div class="card-body text-center">
+            <h5 class="card-title">Blue Denim Jeans</h5>
+            <p class="card-text text-muted">$49.99</p>
+            <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-success">Buy Now</button>
+              <button class="btn btn-outline-primary">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Add more products as needed -->
+    </div>
+  </div>
+</section>
+
+<!-- Contact & Feedback -->
+<footer id="contact" class="bg-dark text-light py-5">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <h4>Contact Us</h4>
+        <p>Email: support@fashionhub.com</p>
+        <p>Phone: +1 (541) 157-4821</p>
+        <!-- <p></p> -->
+         <div class="mt-3">
+            <a href="https://instagram.com" target="_blank" class="me-3 fs-4 footer1" style="color:#E1306C;">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="me-3 fs-4 footer2" style="color:#1877F2;">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://pinterest.com" target="_blank" class="fs-4 footer3" style="color:#BD081C;">
+                <i class="bi bi-pinterest"></i>
+            </a>
+        </div>
+      </div>
+      <!-- Feedback Form -->
+      <div class="col-md-6">
+        <h4>Feedback</h4>
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" placeholder="email@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="feedback" class="form-label">Your Feedback</label>
+            <textarea class="form-control" id="feedback" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Feedback</button>
+        </form>
+      </div>
+    </div>
+    <hr class="mt-4">
+    <p class="text-center mb-0">&copy; 2025 FashionHub. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
